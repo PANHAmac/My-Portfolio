@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 
-class CVProjectAboutMe extends StatefulWidget {
-  const CVProjectAboutMe({super.key});
+class DeployCv extends StatefulWidget {
+  const DeployCv({super.key});
 
   @override
-  State<CVProjectAboutMe> createState() => _CVProjectAboutMeState();
+  State<DeployCv> createState() => _DeployCvState();
 }
 
-class _CVProjectAboutMeState extends State<CVProjectAboutMe>
+class _DeployCvState extends State<DeployCv>
     with SingleTickerProviderStateMixin {
   bool isDarkMode = false;
 
@@ -57,7 +57,13 @@ class _CVProjectAboutMeState extends State<CVProjectAboutMe>
       darkTheme: ThemeData.dark(),
       home: Scaffold(
         appBar: AppBar(
-          title: const Text('My CV'),
+          title: const Text(
+            'MY CV',
+            style: TextStyle(
+              color: Colors.blue,
+              fontStyle: FontStyle.normal,
+            ),
+          ),
           actions: [
             IconButton(
               icon: Icon(isDarkMode ? Icons.dark_mode : Icons.light_mode),
@@ -79,12 +85,13 @@ class _CVProjectAboutMeState extends State<CVProjectAboutMe>
                     decoration: const BoxDecoration(
                       gradient: LinearGradient(
                         colors: [
-                          Color.fromARGB(255, 231, 121, 220),
-                          Color.fromARGB(255, 95, 155, 234),
+                          Color.fromARGB(255, 55, 119, 209),
+                          Color.fromARGB(255, 184, 29, 235),
                         ],
                       ),
                       borderRadius: BorderRadius.vertical(
-                        bottom: Radius.circular(28),
+                        top: Radius.circular(30),
+                        bottom: Radius.circular(30),
                       ),
                     ),
                     child: Column(
@@ -95,7 +102,7 @@ class _CVProjectAboutMeState extends State<CVProjectAboutMe>
                           child: const CircleAvatar(
                             radius: 48,
                             backgroundImage:
-                                AssetImage('assets/MyprofessionalPhoto.jpg'),
+                                AssetImage('assets/Myprofessionalphoto.jpg'),
                           ),
                         ),
                         const SizedBox(height: 16),
@@ -117,13 +124,6 @@ class _CVProjectAboutMeState extends State<CVProjectAboutMe>
                           ),
                         ),
                         const SizedBox(height: 4),
-                        const Text(
-                          'Aspiring Cloud & Network Engineer',
-                          style: TextStyle(
-                            color: Colors.white60,
-                            fontSize: 12,
-                          ),
-                        ),
                       ],
                     ),
                   ),
@@ -248,8 +248,8 @@ class _CVProjectAboutMeState extends State<CVProjectAboutMe>
                 ),
               ),
               backgroundColor: soft
-                  ? const Color.fromARGB(255, 253, 137, 137)
-                  : const Color.fromARGB(255, 183, 161, 248),
+                  ? const Color.fromARGB(255, 18, 113, 203)
+                  : const Color.fromARGB(255, 224, 15, 193),
             );
           }).toList(),
         ),
