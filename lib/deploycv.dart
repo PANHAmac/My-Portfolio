@@ -85,8 +85,8 @@ class _DeployCvState extends State<DeployCv>
                     decoration: const BoxDecoration(
                       gradient: LinearGradient(
                         colors: [
-                          Color.fromARGB(255, 55, 119, 209),
-                          Color.fromARGB(255, 184, 29, 235),
+                          Color.fromARGB(255, 170, 51, 85),
+                          Color.fromARGB(255, 20, 167, 200),
                         ],
                       ),
                       borderRadius: BorderRadius.vertical(
@@ -244,7 +244,7 @@ class _DeployCvState extends State<DeployCv>
                 e,
                 style: TextStyle(
                   color: isDark ? Colors.white : Colors.black,
-                  fontWeight: FontWeight.w500,
+                  fontWeight: FontWeight.w600,
                 ),
               ),
               backgroundColor: soft
